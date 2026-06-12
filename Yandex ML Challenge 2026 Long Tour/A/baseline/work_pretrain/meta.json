@@ -1,0 +1,5 @@
+{
+  "env_id": "cylinder_game",
+  "num_train_samples": 100000,
+  "wall_time_sec": 860.0341882705688
+}
